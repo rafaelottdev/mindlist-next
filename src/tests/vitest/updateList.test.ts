@@ -11,13 +11,13 @@ vi.mock("@neondatabase/serverless", () => ({
   neon: vi.fn(),
 }))
 
-describe("", () => {
+describe("Update list successfully", () => {
   beforeEach(() => {
     vi.clearAllMocks()
     process.env.DATABASE_URL = "postgres://fake-url"
   })
 
-  it("", async () => {
+  it("should update list successfully", async () => {
     vi.mocked(getUser).mockResolvedValue({
       error: false,
       user: { id: "user-1" },
