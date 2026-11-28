@@ -1,8 +1,7 @@
-
-import { getUser } from "@/lib/actions/getUser"
-import { updateProject } from "@/lib/actions/updateProject"
 import { neon } from "@neondatabase/serverless"
 import { beforeEach, describe, expect, it, vi } from "vitest"
+import { getUser } from "@/lib/actions/getUser"
+import { updateProject } from "@/lib/actions/updateProject"
 
 vi.mock("@/lib/actions/getUser", () => ({
   getUser: vi.fn(),
@@ -33,15 +32,12 @@ describe("Update project successfully", () => {
     formData.set("newName", "Meu projeto")
     formData.set("newPriority", "high")
 
-    const result = await updateProject(
-      formData,
-      {
-        id: "project-1",
-        name: "projeto antigo",
-        priority: "low",
-        deadline: "2026-12-30",
-      } as any,
-    )
+    const result = await updateProject(formData, {
+      id: "project-1",
+      name: "projeto antigo",
+      priority: "low",
+      deadline: "2026-12-30",
+    } as any)
 
     expect(result).toEqual({
       error: false,
