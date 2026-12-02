@@ -129,6 +129,7 @@ function TaskCard({
 
           <button
             type="button"
+            aria-label="openTaskMenu"
             className={styles["task-card__toggle-menu"]}
             onClick={(e) => {
               e.stopPropagation()
@@ -148,6 +149,7 @@ function TaskCard({
           >
             <button
               type="button"
+              aria-label="editTaskButton"
               className={styles["task-card__edit-button"]}
               onClick={(e) => {
                 e.stopPropagation()

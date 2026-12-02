@@ -73,7 +73,7 @@ function TaskEditForm({
       <div className={styles["edit-form__input_container"]}>
         <input
           type="text"
-          id=""
+          aria-label="editTaskNameInput"
           className={styles["edit-form__input"]}
           {...register("editTaskName")}
         />
