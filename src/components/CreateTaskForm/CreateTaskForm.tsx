@@ -106,6 +106,7 @@ function CreateTaskForm({
 
         <button
           type="button"
+          aria-label="closeTaskForm"
           className={styles["create-form__cancel-button"]}
           onClick={() => setCreateTaskMode(false)}
         >

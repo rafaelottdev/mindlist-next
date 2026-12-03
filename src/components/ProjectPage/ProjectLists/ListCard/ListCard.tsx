@@ -186,7 +186,11 @@ function ListCard({ list, lists, setLists, projectId }: ListCardProps) {
                 {deleteLoading ? <ButtonLoading /> : <FiTrash />}
               </button>
 
-              <button type="button" onClick={() => setEditMode(true)}>
+              <button
+                type="button"
+                aria-label="editListButton"
+                onClick={() => setEditMode(true)}
+              >
                 <LuClipboardPen />
               </button>
             </div>

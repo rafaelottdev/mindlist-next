@@ -176,6 +176,7 @@ function ProjectCard({ project }: ProjectCardProps) {
                 <li className={styles["project-card__option-items"]}>
                   <button
                     type="button"
+                    aria-label="Excluir projeto"
                     className={`
                       ${styles["project-card__option-button"]}
                       ${styles["project-card__delete-button"]}
