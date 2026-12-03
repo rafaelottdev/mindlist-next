@@ -12,6 +12,24 @@ test.beforeEach(async ({ page }) => {
   await sendButton.click()
 
   await expect(page).toHaveURL("/")
+
+  const deleteButtons = page.getByRole("button", {
+    name: "Excluir projeto",
+  })
+
+  while ((await deleteButtons.count()) > 0) {
+    const previousCount = await deleteButtons.count()
+
+    await deleteButtons.first().click()
+
+    await page
+      .getByRole("button", {
+        name: "Sim",
+      })
+      .click()
+
+    await expect(deleteButtons).toHaveCount(previousCount - 1)
+  }
 })
 
 test("should create project", async ({ page }) => {
@@ -29,7 +47,7 @@ test("should create project", async ({ page }) => {
     name: "Criar Projeto",
   })
 
-  await projectName.fill("projeto")
+  await projectName.fill("projeto 1")
   await projectDate.fill("2050-02-20")
   await projectLowPriority.click()
   await addTagButton.click()

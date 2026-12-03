@@ -13,6 +13,24 @@ test.beforeEach(async ({ page }) => {
 
   await expect(page).toHaveURL("/")
 
+  const deleteButtons = page.getByRole("button", {
+    name: "Excluir projeto",
+  })
+
+  while ((await deleteButtons.count()) > 0) {
+    const previousCount = await deleteButtons.count()
+
+    await deleteButtons.first().click()
+
+    await page
+      .getByRole("button", {
+        name: "Sim",
+      })
+      .click()
+
+    await expect(deleteButtons).toHaveCount(previousCount - 1)
+  }
+
   const addProjectButton = page.getByRole("button", {
     name: "Adicionar Projeto",
   })
