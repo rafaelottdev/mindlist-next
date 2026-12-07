@@ -21,6 +21,10 @@
 
   background-color: $blue-400
 
+  @include fullHd("full_hd")
+    width: 45px
+    height: 45px
+
   @include mobile("tablet")
     width: 30px
     height: 30px
@@ -40,6 +44,10 @@
   border-radius: 5px
   background-color: $blue-400
 
+  @include fullHd("full_hd")
+    min-width: 110px
+    height: 45px
+
   @include mobile("tablet")
     min-width: 60px
     height: 30px
@@ -49,6 +57,9 @@
     font-size: 16px
     letter-spacing: .3px
     color: white
+
+    @include fullHd("full_hd")
+      font-size: 24px
 
     @include mobile("tablet")
       font-size: 14px
@@ -67,6 +78,10 @@
   background-color: $blue-400
 
   transition: .3s
+
+  @include fullHd("full_hd")
+    width: 158px
+    top: 50px
 
   @include mobile("tablet")
     width: 110px
@@ -112,11 +127,17 @@
     z-index: 2
     transition: .3s
 
+    @include fullHd("full_hd")
+      font-size: 21px
+
     @include mobile("tablet")
       font-size: 14px
 
   svg.menu__notification-icon
     font-size: 21px
+
+    @include fullHd("full_hd")
+      font-size: 27px
 
     @include mobile("tablet")
       font-size: 18px
@@ -127,6 +148,9 @@
     letter-spacing: .5px
 
     z-index: 0
+
+    @include fullHd("full_hd")
+      font-size: 18px
 
     @include mobile("tablet")
       font-size: 13px
@@ -169,6 +193,9 @@
 
 .show-menu
   height: 115px
+
+  @include fullHd("full_hd")
+    height: 134px
 
   @include mobile("tablet")
     height: 113px
