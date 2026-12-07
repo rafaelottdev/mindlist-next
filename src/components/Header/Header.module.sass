@@ -2,6 +2,7 @@
   
 .header
   width: 100vw
+  max-width: 1700px
   height: 130px
   padding: 50px 100px 0 100px
 
@@ -12,6 +13,11 @@
   justify-content: space-between
 
   z-index: 10
+
+  @include fullHd("full_hd")
+    margin: 0 auto
+    left: 0
+    right: 0
 
   @include mobile("tablet")
     height: 100px
@@ -33,12 +39,20 @@
   align-items: center
 
   img
+    @include fullHd("full_hd")
+      width: 70px
+      height: 70px
+
     @include mobile("tablet")
       width: 30px
       height: 30px
 
 .header__logo-title
   img
+    @include fullHd("full_hd")
+      width: 200px
+      height: 44px
+
     @include mobile("tablet")
       width: 120px
       height: 26px

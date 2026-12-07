@@ -12,6 +12,10 @@
   color: white
   background-color: $blue-400
 
+  @include fullHd("full_hd")
+    width: 300px
+    left: -315px
+
   @include mobile("tablet")
     width: 220px
     left: -230px
@@ -56,6 +60,9 @@
     font-size: 14px
     font-family: $baloo-medium
     letter-spacing: .5px
+
+    @include fullHd("full_hd")
+      font-size: 16px
     
     @include mobile("tablet")
       font-size: 12px
@@ -71,6 +78,11 @@
     border-radius: 5px
     color: white
     background-color: $blue-300
+
+    @include fullHd("full_hd")
+      width: 260px
+      height: 35px
+      font-size: 16px
 
     @include mobile("tablet")
       width: 200px
@@ -99,6 +111,11 @@
   &:hover
     transform: scale(.95)
     background: $blue-100
+    
+  @include fullHd("full_hd")
+    width: 90px
+    height: 35px
+    font-size: 16px
 
   @include mobile("tablet")
     width: 75px
@@ -113,9 +130,16 @@
   
   background: transparent
 
+  @include fullHd("full_hd")
+    width: 40px
+    height: 40px
+
   svg
     font-size: 18px
     color: white
+
+    @include fullHd("full_hd")
+      font-size: 29px
 
     @include mobile("tablet")
       font-size: 21px
