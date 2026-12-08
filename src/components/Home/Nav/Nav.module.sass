@@ -18,10 +18,17 @@
 
   cursor: pointer
   background: transparent
-  
+
+  @include fullHd("full_hd")
+    width: 45px
+    height: 45px
+
   svg
     color: $blue-100
     font-size: 32px
+
+    @include fullHd("full_hd")
+      font-size: 42px
 
     @include mobile("tablet")
       font-size: 39px
@@ -62,6 +69,9 @@
   font-size: 27px
   font-family: $baloo-extrabold
   letter-spacing: .3px
+
+  @include fullHd("full_hd")
+    font-size: 31px
 
   @include mobile("tablet")
     width: 230px

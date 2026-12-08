@@ -28,6 +28,10 @@
   -webkit-backdrop-filter: blur(10px)
   backdrop-filter: blur(10px)
 
+  @include fullHd("full_hd")
+    height: 50px
+    bottom: 50px
+
   @include mobile("tablet")
     min-width: 350px
     gap: 15px
@@ -50,6 +54,9 @@
 .project-bar__title
   font-size: 16px
 
+  @include fullHd("full_hd")
+    font-size: 21px
+
   @include mobile("tablet")
     font-size: 14px
 
@@ -58,6 +65,9 @@
 
   svg
     font-size: 16px
+
+    @include fullHd("full_hd")
+      font-size: 18px
 
     @include mobile("tablet")
       font-size: 14px
@@ -86,8 +96,15 @@
   border: 1px solid white
   border-radius: 5px
 
+  @include fullHd("full_hd")
+    width: 20px
+    height: 20px
+
   svg
     font-size: 12px
+
+    @include fullHd("full_hd")
+      font-size: 14px
 
 .project-bar__deadline-container
   height: 30px
@@ -112,6 +129,9 @@
 .project-bar__deadline
   font-size: 13px
 
+  @include fullHd("full_hd")
+    font-size: 16px
+
   @include mobile("tablet")
     font-size: 12px
 
@@ -133,6 +153,9 @@
   border: 1px solid rgba(190, 200, 255, 0.22)
   background-color: rgba(255, 255, 255, 0.06)
 
+  @include fullHd("full_hd")
+    font-size: 16px
+
 .project-bar__task-bar-container
   margin-top: 20px
 
@@ -148,6 +171,9 @@
   border-radius: 5px
   background-color: rgba(255, 255, 255, 0.212)
 
+  @include fullHd("full_hd")
+    width: 150px
+
   div
     width: 0%
     height: 100%
@@ -161,6 +187,9 @@
   text-align: center
   display: block
   font-size: 10px
+
+  @include fullHd("full_hd")
+    font-size: 12px
 
 .project-bar__favorite-button
   width: 30px
@@ -179,6 +208,9 @@
 
   svg
     font-size: 18px
+
+    @include fullHd("full_hd")
+      font-size: 21px
 
 // Interativo
 

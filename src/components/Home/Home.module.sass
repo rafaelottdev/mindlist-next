@@ -11,6 +11,9 @@
   display: grid
   grid-template-columns: 1fr .3fr
 
+  @include fullHd("full_hd")
+    margin: 0 auto
+
   @include mobile("tablet")
     height: 100dvh
     overflow-y: hidden
@@ -26,6 +29,9 @@
 .home__page
   padding-top: 25px
   @include flex-center
+
+  @include fullHd("full_hd")
+    padding-top: 50px
 
   @include mobile("tablet")
     width: 100%

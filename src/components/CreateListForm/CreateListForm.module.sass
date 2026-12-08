@@ -1,3 +1,5 @@
+@use "@/styles/abstracts/mixins" as *
+  
 .create-list
   min-width: 350px
   width: 350px
@@ -7,3 +9,8 @@
   position: relative
 
   border-radius: 10px
+
+  @include fullHd("full_hd")
+    width: 400px
+    min-width: 400px
+    min-height: 150px

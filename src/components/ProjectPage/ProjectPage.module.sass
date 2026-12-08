@@ -9,11 +9,15 @@
   position: relative
   overflow: hidden
 
+  @include fullHd("full_hd")
+    padding-top: 230px
+
   @include mobile("tablet")
     height: 100dvh
 
 .project-page-container__lists
   width: 100%
+  max-width: 1800px
   height: 100%
   padding-right: 100px
 
@@ -24,6 +28,9 @@
   overflow-x: auto
   overflow-y: hidden
   z-index: 1
+
+  @include fullHd("full_hd")
+    margin: 0 auto
 
   @include mobile("tablet")
     padding-right: 10px

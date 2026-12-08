@@ -23,6 +23,11 @@
   backdrop-filter: blur(15px)
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25), 0 0 12px rgba(55, 90, 255, 0.08)
 
+  @include fullHd("full_hd")
+    width: 400px
+    min-height: 150px
+    
+
 .list-card__info-top
   padding: 8px 0
   display: flex
@@ -34,9 +39,19 @@
   align-items: center
   gap: 10px
 
+  h4
+    @include fullHd("full_hd")
+      font-size: 18px
+
+  svg
+    @include fullHd("full_hd")
+      font-size: 18px
+
 .list-card__task-count
   font-size: 13px
-  // font-family: $baloo-medium
+
+  @include fullHd("full_hd")
+    font-size: 16px
 
 .list-card__task-list
   max-height: 216px
@@ -103,8 +118,12 @@
 
   &:hover
     background-color: #ffffff14
+
+  @include fullHd("full_hd")
+    height: 40px
+    font-size: 18px
+
   p
-    
     font-family: $baloo-regular
     letter-spacing: .3px
 
@@ -149,5 +168,12 @@
     &:hover
       background-color: #ffffff14
 
+    @include fullHd("full_hd")
+      width: 30px
+      height: 30px
+
     svg
       font-size: 16px
+
+      @include fullHd("full_hd")
+        font-size: 19px

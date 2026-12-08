@@ -26,6 +26,13 @@
 
     color: #ffffff71
 
+    @include fullHd("full_hd")
+      font-size: 16px
+
+  @include fullHd("full_hd")
+    height: 40px
+    font-size: 16px
+
 .create-form__button-container
   display: flex
   justify-content: space-between
@@ -46,6 +53,11 @@
   font-size: 14px
   font-family: $baloo-medium
   letter-spacing: .3px
+
+  @include fullHd("full_hd")
+    width: 80px
+    height: 35px
+    font-size: 16px
   
   div
     border-top-color: $blue-400
@@ -57,8 +69,15 @@
   color: white
   background-color: transparent
 
+  @include fullHd("full_hd")
+    width: 35px
+    height: 35px
+
   svg
     font-size: 24px
+
+    @include fullHd("full_hd")
+      font-size: 31px
 
 .input-error
   font-size: 12px
