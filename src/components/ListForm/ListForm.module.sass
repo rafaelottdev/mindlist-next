@@ -19,6 +19,10 @@
   -webkit-backdrop-filter: blur(15px)
   backdrop-filter: blur(15px)
 
+  @include fullHd("full_hd")
+    width: 400px
+    min-height: 150px
+
 .list-form__field-container
   display: flex
   flex-direction: column
@@ -33,6 +37,9 @@
     padding-left: 1px
     font-size: 13px
 
+    @include fullHd("full_hd")
+      font-size: 16px
+
   input
     width: 210px
     height: 30px
@@ -44,11 +51,18 @@
     border-radius: 5px
     background-color: $blue-300
 
+    @include fullHd("full_hd")
+      width: 250px
+      font-size: 16px
+
 .list-form__priority-container
   legend
     padding-left: 1px
     font-size: 13px
     margin-bottom: -2px
+
+    @include fullHd("full_hd")
+      font-size: 16px
 
 .list-form__priority-options
   display: flex
@@ -62,6 +76,9 @@
   label
     font-size: 14px
 
+    @include fullHd("full_hd")
+      font-size: 16px
+
 .list-form__button-container
   height: 100%
   padding: 36px 0 11px 0
@@ -70,6 +87,9 @@
   flex-direction: column
   justify-content: space-between
   align-items: center
+
+  @include fullHd("full_hd")
+    padding-top: 44px
 
   button
     @include flex-center
@@ -91,6 +111,10 @@
   &:hover
     transform: scale(.95)
 
+  @include fullHd("full_hd")
+    width: 90px
+    font-size: 16px
+
   div
     border-top-color: $blue-400
 
@@ -107,6 +131,9 @@
 
   svg
     font-size: 27px
+
+    @include fullHd("full_hd")
+      font-size: 31px
 
 .input-error
   margin-top: -1px
