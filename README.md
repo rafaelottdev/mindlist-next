@@ -1,8 +1,8 @@
-# Mind List Next
+# MindList Next
 
 Aplicação web para gerenciamento de projetos, listas e tarefas.
 
-O Mind List Next é uma evolução do Mind List original, reconstruído com Next.js, React, TypeScript e Sass. Nesta versão, o projeto foi desenvolvido com foco em uma arquitetura mais moderna, organização de código, autenticação, persistência de dados e qualidade de desenvolvimento.
+O MindList Next é uma evolução do [MindList](https://github.com/rafaelottdev/mindlist) original, reconstruído com Next.js, React, TypeScript e Sass. Nesta versão, o projeto foi desenvolvido com foco em uma arquitetura mais moderna, organização de código, autenticação, persistência de dados e qualidade de desenvolvimento.
 
 ## 🛠️ Stack e ferramentas
 
